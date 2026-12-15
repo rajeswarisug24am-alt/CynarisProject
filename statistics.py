@@ -1,23 +1,32 @@
 import numpy as np
 import pandas as pd
 
-# Load CSV dataset
+# Read CSV dataset
 df = pd.read_csv("data/students.csv")
 
-print("Dataset:")
+print("===== ORIGINAL DATASET =====")
 print(df)
 
-# Convert to NumPy array
+# Convert CSV data into NumPy array
 data = df.to_numpy()
 
-# Calculate mean
-print("\nMean:")
-print(np.mean(data, axis=0))
+# Calculate Mean
+mean_values = np.mean(data, axis=0)
 
-# Calculate standard deviation
-print("\nStandard Deviation:")
-print(np.std(data, axis=0))
+# Calculate Standard Deviation
+std_values = np.std(data, axis=0)
 
-# Calculate correlation
-print("\nCorrelation Matrix:")
-print(np.corrcoef(data, rowvar=False))
+# Calculate Correlation
+correlation = np.corrcoef(data, rowvar=False)
+
+print("\n===== MEAN =====")
+print("Hours Studied, Marks, Attendance:")
+print(mean_values)
+
+print("\n===== STANDARD DEVIATION =====")
+print(std_values)
+
+print("\n===== CORRELATION MATRIX =====")
+print(correlation)
+
+print("\n===== TASK COMPLETED =====")
