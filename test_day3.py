@@ -1,30 +1,25 @@
-
 import pandas as pd
 import numpy as np
-from sklearn.impute import SimpleImputer
 
-# Create sample dataset
-data = {
-    "Age": [22, 25, np.nan, 28, 24],
-    "Salary": [20000, 30000, 25000, np.nan, 28000]
-}
+# Load the rainfall dataset
+df = pd.read_csv("indian_rainfall.csv.csv")
 
-df = pd.DataFrame(data)
+# Display statistical summary
+print("\n1. DATA DESCRIPTION")
+print(df.describe())
 
-# Fill missing values using the mean
-imputer = SimpleImputer(strategy="mean")
-df[["Age", "Salary"]] = imputer.fit_transform(df[["Age", "Salary"]])
+# Display dataset information
+print("\n2. DATA INFORMATION")
+df.info()
 
-# Test 1: Check for missing values
-assert df.isnull().sum().sum() == 0
+# Check missing values
+print("\n3. MISSING VALUES")
+print(df.isnull().sum())
 
-# Test 2: Check the number of rows
-assert len(df) == 5
-
-# Test 3: Check column names
-assert list(df.columns) == ["Age", "Salary"]
-
-# Test 4: Check data types
-assert df["Age"].dtype in [np.dtype("float64"), np.dtype("int64")]
-
-print("All tests passed successfully!")
+# Document observations
+print("\n4. FIVE OBSERVATIONS")
+print("1. Dataset contains rainfall-related records.")
+print("2. Describe provides statistical information.")
+print("3. Info displays column names and data types.")
+print("4. Isnull identifies missing values.")
+print("5. Missing values should be handled before ML.")
