@@ -1,53 +1,24 @@
-# Python for ML – NumPy Fundamentals
+## Week 2 – Feature Engineering and Selection
 
-## Project Overview
+### Day 1: Categorical Encoding
+- Applied LabelEncoder.
+- Applied OneHotEncoder.
+- Applied OrdinalEncoder.
+- Compared the advantages and limitations of each method.
 
-This project demonstrates the fundamentals of NumPy for Machine Learning.
+### Day 2: Feature Scaling
+- Applied StandardScaler.
+- Applied MinMaxScaler.
+- Applied RobustScaler.
+- Applied Normalizer.
+- Compared feature distributions before and after scaling.
 
-## Technologies Used
+### Day 3: Feature Selection
+- Used SelectKBest with f_classif and chi2.
+- Compared feature rankings.
+- Documented why rankings differ.
 
-- Python
-- NumPy
-- Pandas
-- Scikit-Learn
-
-## Practical Tasks Completed
-
-1. Created 1D, 2D and 3D NumPy arrays.
-2. Verified array shapes.
-3. Implemented broadcasting.
-4. Performed vectorised operations.
-5. Implemented matrix multiplication.
-6. Calculated mean and standard deviation.
-7. Calculated correlation using a CSV dataset.
-
-## Project Structure
-
-```text
-CynarisProject/
-├── data/
-│   └── students.csv
-├── numpy_basics.py
-├── statistics.py
-├── README.md
-└── .gitignore
-```
-
-## How to Run
-
-Install dependencies:
-
-```bash
-pip install numpy pandas scikit-learn
-```
-
-Run:
-
-```bash
-python numpy_basics.py
-python statistics.py
-```
-
-## Learning Outcome
-
-Learned NumPy arrays, broadcasting, vectorisation, matrix multiplication and statistical operations.
+### Day 4: Recursive Feature Elimination
+- Applied RFE with LogisticRegression.
+- Selected the top five features.
+- Recorded eliminated features and their rankings.
