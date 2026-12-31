@@ -1,0 +1,4 @@
+Model,MSE,RMSE,MAE,R2 Score
+Linear Regression,2900.19,53.85,42.79,0.4526
+Ridge Regression,2892.01,53.78,42.81,0.4541
+Lasso Regression,2884.62,53.71,42.81,0.4555
